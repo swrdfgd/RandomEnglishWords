@@ -28,11 +28,18 @@
   }
 
   h1 {
-    color: #6a8caf;
     text-align: center;
-    margin-bottom: 30px;
-    font-weight: 300;
-    letter-spacing: 1px;
+    margin: 10px 0 30px 0;
+    width: 100%;
+  }
+
+  .logo-img {
+    max-width: 100%;
+    width: 650px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
   }
 
   /* Grid Responsif pengganti Tabel */
@@ -139,7 +146,9 @@
 </head>
 <body>
 
-  <h1>Random English Words</h1>
+  <h1>
+    <img src="logo.png" alt="Random English Words" class="logo-img">
+  </h1>
   <div id="word-grid"></div>
   <button id="tambah-btn" onclick="buatGridKata()">Load More Words...</button>
 
@@ -172,7 +181,7 @@
         [kataCapital, `https://www.collinsdictionary.com/us/dictionary/english/${kata}`, 'Collins'],
         [kataCapital, `https://www.dictionary.com/browse/${kata}`, 'Dictionary.com'],
         [kataCapital, `https://dictionary.scandict.com/id/search?q=${kata}`, 'Scan Dict'],
-	[kataCapital, `https://onelook.com/?w=${kata}`, 'One Look']
+        [kataCapital, `https://onelook.com/?w=${kata}`, 'One Look']
       ];
 
       return daftarLink[Math.floor(Math.random() * daftarLink.length)];
